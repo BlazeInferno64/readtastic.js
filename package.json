@@ -1,6 +1,6 @@
 {
   "name": "readtastic",
-  "version": "1.2.0",
+  "version": "1.5.0",
   "main": "index.js",
   "scripts": {
     "test": "jest"
@@ -41,9 +41,10 @@
   },
   "description": "Readtastic is a fast, minimaslitic, light-weight, promise based tool for interacting with input stream line by line.",
   "devDependencies": {
-    "@eslint/js": "^9.17.0",
-    "eslint": "^9.17.0",
-    "globals": "^15.14.0",
-    "jest": "^29.7.0"
+    "@eslint/js": "^10.0.1",
+    "@jest/globals": "^30.4.1",
+    "eslint": "^10.4.0",
+    "globals": "^17.6.0",
+    "jest": "^30.4.2"
   }
 }

@@ -56,6 +56,13 @@ try {
         output: process.stdout
     });
 
+    // Listen to native readline events using the .on() function
+    readtastic.on('line', (line) => {
+        if (line.trim().toLowerCase() === 'exit') {
+            readtastic.close();
+        }
+    });
+
     // Prompt the user
     // Use await since it's an async function
     const phrase = await readtastic.prompt("What do you think of readtastic?\n");

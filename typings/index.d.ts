@@ -1,8 +1,8 @@
-// Copyright (c) 2024 BlazeInferno64 --> https://github.com/blazeinferno64.
+// Copyright (c) 2026 BlazeInferno64 --> https://github.com/blazeinferno64.
 //
 // Author(s) -> BlazeInferno64
 //
-// Last updated: 23/12/2024
+// Last updated: 27/05/2026
 
 // Type definitions for 'readtastic'
 
@@ -131,17 +131,17 @@ interface Readtastic {
      * Returns the package version number.
      * @example
      * // Simple example.
-     * console.log(readtastic.VERSION());
+     * console.log(readtastic.VERSION); // Logging the version number to the console.
      */
-    VERSION(): string;
+    VERSION: string;
 
     /**
      * @returns {AboutObject<Object>} Returns a object which contains some info regarding readtastic.
      * @example 
-     * console.log(readtastic.about()); 
+     * console.log(readtastic.ABOUT); 
      * // Logging the about object to the console.
     */
-    ABOUT(): AboutObject;
+    ABOUT: AboutObject;
 
     /**
      * Adds a listener for the specified event.
@@ -151,6 +151,12 @@ interface Readtastic {
      * // on() example.
      * readtastic.on('line', (input) => {
      *     console.log(`Received line: ${input}`);
+     * 
+     *     if (input.toLowerCase() === 'exit') {
+     *         console.log('Exiting...');
+     *         readtastic.close();
+     *         process.exit(0);
+     *     }
      * });
      */
     on<K extends keyof ReadlineInterface>(event: K, listener: ReadlineInterface[K]): void;
